@@ -13,3 +13,8 @@ const_format    = "0.2"
 [target.'cfg(target_os = "linux")'.dependencies]
 libc            = "0.2"
 memmap2         = "0.9"
+
+[target.'cfg(target = "armv7-unknown-linux-gnueabihf")'.dependencies]
+sdl2 = { version = "0.38", features = ["image", "ttf", "mixer"] }
+# "bundled",
+# "static-link"

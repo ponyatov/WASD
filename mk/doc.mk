@@ -1,7 +1,7 @@
 .PHONY: doc
 doc:
-	rsync -r $(HOME)/metadoc/$(APP)/ doc/$(APP)/
-	rsync -r $(HOME)/metadoc/irust/ doc/irust/
+	-rsync -r $(HOME)/metadoc/$(APP)/ doc/$(APP)/
+	-rsync -r $(HOME)/metadoc/irust/ doc/irust/
 	git add $@
 
 .PHONY: doxy

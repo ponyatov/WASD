@@ -11,6 +11,8 @@ Debian_update: apt.$(WS)
 	sudo apt install -uy `cat apt.$(WS)` $(APT)
 
 Raspbian_install:
+	sudo apt install rustup
+	rustup default stable
 Raspbian_update: apt.$(WS)
 	sudo apt update
 	sudo apt install -uy `cat apt.$(WS)` $(APT)

@@ -1,2 +1,2 @@
 git make curl fzf
-code meld
+vim-gui-common meld

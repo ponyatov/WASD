@@ -1,0 +1,15 @@
+[package]
+name            =  "wasd"
+version         =  "0.0.1"
+description     =  "virtualized game engine"
+authors         = ["Dmitry Ponyatov <dponyatov@gmail.com>"]
+license         =  "MIT"
+repository      =  "github: https://github.com/ponyatov/wasd"
+edition         =  "2024"
+
+[dependencies]
+const_format    = "0.2"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc            = "0.2"
+memmap2         = "0.9"

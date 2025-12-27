@@ -15,6 +15,7 @@ libc            = "0.2"
 memmap2         = "0.9"
 
 [target.'cfg(target = "armv7-unknown-linux-gnueabihf")'.dependencies]
-sdl2 = { version = "0.38", features = ["image", "ttf", "mixer"] }
+rppal = "0.22"
+sdl2  = { version = "0.38", features = ["image", "ttf", "mixer"] }
 # "bundled",
 # "static-link"
